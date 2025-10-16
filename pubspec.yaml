@@ -1,5 +1,5 @@
 name: alarm_clock
-description: "A new Flutter project."
+description: "Alarm Cycles is a versatile alarm app that lets you design personalized repeating patterns to fit your unique schedule. Whether you're a shift worker, traveler, or someone with irregular routines, easily set custom cycles—like alarms at 7 AM for two days, followed by 7 PM alarms for the next two days, then four alarm-free days—and have the pattern repeat indefinitely. Say goodbye to rigid daily or weekly alarms and wake up on your terms."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -51,7 +51,6 @@ dev_dependencies:
 
 # The following section is specific to Flutter packages.
 flutter:
-
   # The following line ensures that the Material Icons font is
   # included with your application, so that you can use the icons in
   # the material Icons class.
